@@ -1,0 +1,17 @@
+feature,value,shap_toward_predicted,shap_toward_true,net_for_predicted_over_true
+Perimeter,933.372,0.3586,-1.5451,1.9037
+Solidity,0.9819,1.3501,-0.3329,1.6829
+ShapeFactor4,0.9981,1.5856,0.1434,1.4422
+roundness,0.8178,1.2603,0.0593,1.201
+Compactness,0.8824,0.606,1.3873,-0.7812
+ShapeFactor1,0.0054,0.662,0.1226,0.5394
+MinorAxisLength,237.5331,0.4835,0.014,0.4695
+AspectRation,1.2818,0.0369,0.5032,-0.4663
+MajorAxisLength,304.4774,-0.0319,-0.408,0.3761
+ShapeFactor2,0.002,0.0621,-0.2683,0.3304
+ConvexArea,57737.0,0.192,-0.0513,0.2432
+Extent,0.7774,0.1178,-0.0832,0.201
+ShapeFactor3,0.7786,0.1035,0.275,-0.1715
+Area,56693.0,0.018,-0.0887,0.1067
+EquivDiameter,268.6704,0.012,-0.0709,0.0829
+Eccentricity,0.6256,0.0199,0.0765,-0.0565

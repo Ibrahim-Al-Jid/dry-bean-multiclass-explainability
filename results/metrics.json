@@ -1,0 +1,300 @@
+{
+  "data": {
+    "raw_rows": 13611,
+    "duplicates_dropped": 68,
+    "rows_used": 13543,
+    "features": 16,
+    "classes": [
+      "BARBUNYA",
+      "BOMBAY",
+      "CALI",
+      "DERMASON",
+      "HOROZ",
+      "SEKER",
+      "SIRA"
+    ],
+    "class_counts": {
+      "BARBUNYA": 1322,
+      "BOMBAY": 522,
+      "CALI": 1630,
+      "DERMASON": 3546,
+      "HOROZ": 1860,
+      "SEKER": 2027,
+      "SIRA": 2636
+    },
+    "train_rows": 10834,
+    "test_rows": 2709
+  },
+  "cv_train": {
+    "Dummy (most frequent)": {
+      "accuracy": 0.2619,
+      "macro_f1": 0.0593
+    },
+    "Logistic regression": {
+      "accuracy": 0.9243,
+      "macro_f1": 0.9365
+    },
+    "SVM (RBF)": {
+      "accuracy": 0.9327,
+      "macro_f1": 0.9438
+    },
+    "Random forest": {
+      "accuracy": 0.9238,
+      "macro_f1": 0.935
+    },
+    "Hist gradient boosting": {
+      "accuracy": 0.9292,
+      "macro_f1": 0.9411
+    },
+    "XGBoost": {
+      "accuracy": 0.9299,
+      "macro_f1": 0.9415
+    }
+  },
+  "best_cv_overall": "SVM (RBF)",
+  "test": {
+    "Dummy (most frequent)": {
+      "accuracy": 0.2617,
+      "balanced_accuracy": 0.1429,
+      "macro_f1": 0.0593,
+      "log_loss": 26.6103
+    },
+    "Logistic regression": {
+      "accuracy": 0.9192,
+      "balanced_accuracy": 0.93,
+      "macro_f1": 0.9302,
+      "log_loss": 0.2183
+    },
+    "SVM (RBF)": {
+      "accuracy": 0.9236,
+      "balanced_accuracy": 0.934,
+      "macro_f1": 0.9347,
+      "log_loss": 0.2118
+    },
+    "Random forest": {
+      "accuracy": 0.9203,
+      "balanced_accuracy": 0.9304,
+      "macro_f1": 0.9314,
+      "log_loss": 0.287
+    },
+    "Hist gradient boosting": {
+      "accuracy": 0.9188,
+      "balanced_accuracy": 0.9296,
+      "macro_f1": 0.9306,
+      "log_loss": 0.2243
+    },
+    "XGBoost": {
+      "accuracy": 0.921,
+      "balanced_accuracy": 0.9314,
+      "macro_f1": 0.9324,
+      "log_loss": 0.2206
+    }
+  },
+  "explained_model": "XGBoost",
+  "per_class_test": {
+    "BARBUNYA": {
+      "precision": 0.9264,
+      "recall": 0.9019,
+      "f1-score": 0.914,
+      "support": 265
+    },
+    "BOMBAY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 104
+    },
+    "CALI": {
+      "precision": 0.9164,
+      "recall": 0.9417,
+      "f1-score": 0.9289,
+      "support": 326
+    },
+    "DERMASON": {
+      "precision": 0.9096,
+      "recall": 0.9224,
+      "f1-score": 0.916,
+      "support": 709
+    },
+    "HOROZ": {
+      "precision": 0.9643,
+      "recall": 0.9435,
+      "f1-score": 0.9538,
+      "support": 372
+    },
+    "SEKER": {
+      "precision": 0.948,
+      "recall": 0.9433,
+      "f1-score": 0.9457,
+      "support": 406
+    },
+    "SIRA": {
+      "precision": 0.8705,
+      "recall": 0.8672,
+      "f1-score": 0.8688,
+      "support": 527
+    }
+  },
+  "top_confusions_true_pred_count": [
+    [
+      "SIRA",
+      "DERMASON",
+      54
+    ],
+    [
+      "DERMASON",
+      "SIRA",
+      44
+    ],
+    [
+      "BARBUNYA",
+      "CALI",
+      18
+    ],
+    [
+      "DERMASON",
+      "SEKER",
+      11
+    ],
+    [
+      "SEKER",
+      "SIRA",
+      10
+    ]
+  ],
+  "correlated_groups_rho_ge_0.95": [
+    [
+      "Area",
+      "Perimeter",
+      "MajorAxisLength",
+      "ConvexArea",
+      "EquivDiameter"
+    ],
+    [
+      "AspectRation",
+      "Eccentricity",
+      "Compactness",
+      "ShapeFactor3"
+    ],
+    [
+      "MinorAxisLength",
+      "ShapeFactor1"
+    ]
+  ],
+  "shap_additivity_max_abs_error": 9e-06,
+  "rank_agreement_shap_vs_permutation_spearman": 0.765,
+  "top5_shap": {
+    "Perimeter": 0.564,
+    "Compactness": 0.563,
+    "MinorAxisLength": 0.549,
+    "ShapeFactor1": 0.534,
+    "Area": 0.488
+  },
+  "top5_permutation": {
+    "ShapeFactor4": 0.0695,
+    "roundness": 0.0619,
+    "Compactness": 0.0476,
+    "Area": 0.0192,
+    "MinorAxisLength": 0.0149
+  },
+  "top5_grouped_permutation": {
+    "Area + Perimeter + MajorAxisLength + ConvexArea + EquivDiameter": 0.3233,
+    "AspectRation + Eccentricity + Compactness + ShapeFactor3": 0.2345,
+    "MinorAxisLength + ShapeFactor1": 0.1548,
+    "ShapeFactor4": 0.07,
+    "roundness": 0.0622
+  },
+  "hardest_class": "SIRA",
+  "local_example": {
+    "true": "SEKER",
+    "predicted": "BARBUNYA",
+    "predicted_probability": 0.999,
+    "true_class_probability": 0.001,
+    "top_drivers": [
+      "Perimeter",
+      "Solidity",
+      "ShapeFactor4"
+    ]
+  },
+  "top_k_shap_retrain": {
+    "2": {
+      "features": [
+        "Perimeter",
+        "Compactness"
+      ],
+      "macro_f1": 0.8891
+    },
+    "3": {
+      "features": [
+        "Perimeter",
+        "Compactness",
+        "MinorAxisLength"
+      ],
+      "macro_f1": 0.9197
+    },
+    "4": {
+      "features": [
+        "Perimeter",
+        "Compactness",
+        "MinorAxisLength",
+        "ShapeFactor1"
+      ],
+      "macro_f1": 0.9205
+    },
+    "6": {
+      "features": [
+        "Perimeter",
+        "Compactness",
+        "MinorAxisLength",
+        "ShapeFactor1",
+        "Area",
+        "roundness"
+      ],
+      "macro_f1": 0.916
+    },
+    "8": {
+      "features": [
+        "Perimeter",
+        "Compactness",
+        "MinorAxisLength",
+        "ShapeFactor1",
+        "Area",
+        "roundness",
+        "ConvexArea",
+        "ShapeFactor4"
+      ],
+      "macro_f1": 0.9258
+    },
+    "16": {
+      "features": "all",
+      "macro_f1": 0.9336
+    }
+  },
+  "random_k_control_5_draws": {
+    "2": {
+      "mean": 0.8133,
+      "min": 0.6999,
+      "max": 0.888
+    },
+    "3": {
+      "mean": 0.8937,
+      "min": 0.8851,
+      "max": 0.9102
+    },
+    "4": {
+      "mean": 0.9006,
+      "min": 0.8923,
+      "max": 0.9183
+    },
+    "6": {
+      "mean": 0.9226,
+      "min": 0.9177,
+      "max": 0.9306
+    },
+    "8": {
+      "mean": 0.9193,
+      "min": 0.8972,
+      "max": 0.9324
+    }
+  }
+}
